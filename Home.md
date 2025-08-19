@@ -4,7 +4,6 @@ We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). 
 
 ## HOWTO's, Tutorials
 
- - [[Shared Behaviours]]
  - [[Third party reporters]]
  - [[Third party UIs]]
  - [[Tagging]]
