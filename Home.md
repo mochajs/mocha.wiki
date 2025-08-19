@@ -1,10 +1,13 @@
 ## Deprecation notice
 
-We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). We'll keep pages up here for a while so links don't break, but please be on the lookout for updated links to pages within mochajs.org instead of pages here for documentation and examples. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details
+We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). We'll keep pages up here for a while so links don't break, but please be on the lookout for updated links to pages within mochajs.org instead of pages here for documentation and examples. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details.
+
+We'll be removing links from this page to other pages in the wiki and replacing them with links to the new site :)
 
 ## HOWTO's, Tutorials
 
- - [[Third party reporters]]
+- [Spies](https://mochajs.org/next/explainers/spies)
+- [Third party reporters](https://mochajs.org/next/explainers/third-party-reporters)
  - [[Third party UIs]]
  - [[Tagging]]
  - [Find a specific global leak](/mochajs/mocha/wiki/HOW-TO:-Find-a-specific-global-leak)
