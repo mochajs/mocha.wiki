@@ -1,6 +1,9 @@
+## Deprecation notice
+
+We're in the process of moving this wiki to mochajs.org. We'll keep pages up here for a while so links don't break, but please be on the lookout for updated links to pages within mochajs.org instead of github.com for documentation and examples.
+
 ## HOWTO's, Tutorials
 
- - [[Spies]]
  - [[Shared Behaviours]]
  - [[Third party reporters]]
  - [[Third party UIs]]
