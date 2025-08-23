@@ -8,10 +8,10 @@ We'll be replacing links to other pages in the wiki with links to the new site :
 
 - [Spies](https://mochajs.org/next/explainers/spies)
 - [Third party reporters](https://mochajs.org/next/explainers/third-party-reporters)
- - [[Third party UIs]]
+- [[Third party UIs]]
 - [Tagging](https://mochajs.org/next/explainers/tagging)
- - [Find a specific global leak](/mochajs/mocha/wiki/HOW-TO:-Find-a-specific-global-leak)
- - [Count assertions](/mochajs/mocha/wiki/HOW-TO:-Count-assertions)
+- [Find a specific global leak](https://mochajs.org/next/explainers/find-global-leaks)
+- [Count assertions](https://mochajs.org/next/explainers/count-assertions)
 
 ## Add-ons
 
