@@ -86,7 +86,7 @@ Warning: this section is very old (~2012) and many of these repos are abandoned,
   - [mocha.js-haxe](https://github.com/rjanicek/mocha.js-haxe) -- [Haxe](http://haxe.org) mocha integration
   - [Yadda](https://github.com/acuminous/yadda) -- Run BDD feature files with mocha
 
-</summary>
+</details>
 
 ## Mocha Examples
 [Express](https://github.com/visionmedia/express/tree/master/test) | [Connect](https://github.com/senchalabs/connect/tree/master/test)
