@@ -15,6 +15,10 @@ We'll be replacing links to other pages in the wiki with links to the new site :
 
 ## Add-ons
 
+Warning: this section is very old (~2012) and many of these repos are abandoned, niche, and maybe never functioned. Use at your own risk, they are not necessarily recommended by maintainers. We are preserving this list here while we curate a new one. See [issue #5445](https://github.com/mochajs/mocha/issues/5445) for details
+
+<details><summary>Old recommendations</summary>
+
 ### Assertion Libraries
 
  - [unexpected](https://unexpectedjs.github.io/) - extensible BDD assertion toolkit *recommended*
@@ -81,6 +85,8 @@ We'll be replacing links to other pages in the wiki with links to the new site :
   - [Teaspoon](https://github.com/modeset/teaspoon) -- Ruby on Rails mocha integration
   - [mocha.js-haxe](https://github.com/rjanicek/mocha.js-haxe) -- [Haxe](http://haxe.org) mocha integration
   - [Yadda](https://github.com/acuminous/yadda) -- Run BDD feature files with mocha
+
+</summary>
 
 ## Mocha Examples
 [Express](https://github.com/visionmedia/express/tree/master/test) | [Connect](https://github.com/senchalabs/connect/tree/master/test)
