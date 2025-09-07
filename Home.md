@@ -16,17 +16,3 @@ We'll be replacing links to other pages in the wiki with links to the new site :
 ## Add-ons
 
 See [Related tools | Mocha](https://mochajs.org/next/explainers/related-tools/)
-
-## Mocha Examples
-
-The below examples are very old and haven't been reviewed in years. Reference at your own risk! Ref [issue #5248](https://github.com/mochajs/mocha/issues/5248) for cleanup work.
-
-<details><summary>Outdated examples</summary>
-
-[Express](https://github.com/visionmedia/express/tree/master/test) | [Connect](https://github.com/senchalabs/connect/tree/master/test)
-
-[SuperAgent](https://github.com/visionmedia/superagent/tree/master/test/node) | [WebSocket.io](https://github.com/LearnBoost/websocket.io/tree/master/test) | [Mocha](https://github.com/visionmedia/mocha/tree/master/test)
-
-[js-testing-boilerplates](https://github.com/js-coder/js-testing-boilerplates)
-
-</details>
