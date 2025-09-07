@@ -4,11 +4,11 @@ We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). 
 
 We'll be replacing links to other pages in the wiki with links to the new site :)
 
-## HOWTO's, Tutorials
+## Explainers
 
 - [Spies](https://mochajs.org/next/explainers/spies)
 - [Third party reporters](https://mochajs.org/next/explainers/third-party-reporters)
-- [[Third party UIs]]
+- [Third party UIs](https://mochajs.org/next/explainers/third-party-uis/)
 - [Tagging](https://mochajs.org/next/explainers/tagging)
 - [Find a specific global leak](https://mochajs.org/next/explainers/find-global-leaks)
 - [Count assertions](https://mochajs.org/next/explainers/count-assertions)
