@@ -1,6 +1,6 @@
 ## Wiki migration notice
 
-We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). We'll keep pages up here for indefinitely so links don't break, but please be on the lookout for updated links to pages within mochajs.org instead of pages here for documentation and examples. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details.
+We're in the process of moving this wiki to [mochajs.org](https://mochajs.org). We'll keep pages up here indefinitely so links don't break, but please be on the lookout for updated links to pages within mochajs.org instead of pages here for documentation and examples. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details.
 
 We'll be replacing links to other pages in the wiki with links to the new site :)
 
