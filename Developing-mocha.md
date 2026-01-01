@@ -1,1 +1,1 @@
-These docs have moved to https://github.com/mochajs/mocha/blob/main/.github/DEVELOPMENT.md
+This page has moved to https://github.com/mochajs/mocha/blob/main/.github/DEVELOPMENT.md
