@@ -1,1 +1,1 @@
-See: https://github.com/visionmedia/mocha/wiki/Developing-mocha#environment-setup
+This page has moved to https://github.com/visionmedia/mocha/wiki/Developing-mocha#environment-setup
