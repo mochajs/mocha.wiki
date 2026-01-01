@@ -1,1 +1,1 @@
-This content has moved to https://mochajs.org/next/explainers/programmatic-usage/
+This page has moved to https://mochajs.org/next/explainers/programmatic-usage/
