@@ -15,4 +15,4 @@ We've replaced these links to other pages in the wiki with links to the new site
 
 ## Add-ons
 
-See [Related tools | Mocha](https://mochajs.org/next/explainers/related-tools/)
+- [Related tools](https://mochajs.org/next/explainers/related-tools/)
