@@ -1,6 +1,6 @@
 ## Wiki migration notice
 
-We've moved all wiki content to [mochajs.org](https://mochajs.org). We'll keep pages up here indefinitely, but all wiki content has been replaced with links to pages in mochajs.org. Be sure to update your bookmarks just in case. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details.
+All wiki content is now in [mochajs.org](https://mochajs.org)! We'll keep pages up here indefinitely, but all wiki content has been replaced with links to pages in mochajs.org. Be sure to update your bookmarks just in case. See [issue #5248](https://github.com/mochajs/mocha/issues/5248) for details.
 
 We've replaced these links to other pages in the wiki with links to the new site :)
 
