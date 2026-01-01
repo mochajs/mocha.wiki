@@ -1,1 +1,1 @@
-This page has moved to [Tutorial: Spies - Documentation](https://mochajs.org/api/tutorial-spies)
+This page has moved to https://mochajs.org/next/explainers/spies/
