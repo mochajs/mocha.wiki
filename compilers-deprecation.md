@@ -1,1 +1,1 @@
-This notice has been moved to https://mochajs.org/next/explainers/compilers-deprecation
+This page has moved to https://mochajs.org/next/explainers/compilers-deprecation
