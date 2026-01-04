@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/find-global-leaks
+This page has moved to https://mochajs.org/explainers/find-global-leaks
