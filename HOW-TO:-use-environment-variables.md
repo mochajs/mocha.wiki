@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/environment-variables/
+This page has moved to https://mochajs.org/explainers/environment-variables/
