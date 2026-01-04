@@ -1,1 +1,1 @@
-This page has moved to [mochajs.org/next/explainers/third-party-uis](https://mochajs.org/next/explainers/third-party-uis/)
+This page has moved to https://mochajs.org/explainers/third-party-uis/
