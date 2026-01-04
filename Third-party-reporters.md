@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/third-party-reporters
+This page has moved to https://mochajs.org/explainers/third-party-reporters
