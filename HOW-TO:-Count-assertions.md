@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/count-assertions
+This page has moved to https://mochajs.org/count-assertions
