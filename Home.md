@@ -6,13 +6,13 @@ We've replaced these links to other pages in the wiki with links to the new site
 
 ## Explainers
 
-- [Spies](https://mochajs.org/next/explainers/spies)
-- [Third party reporters](https://mochajs.org/next/explainers/third-party-reporters)
-- [Third party UIs](https://mochajs.org/next/explainers/third-party-uis/)
-- [Tagging](https://mochajs.org/next/explainers/tagging)
-- [Find a specific global leak](https://mochajs.org/next/explainers/find-global-leaks)
-- [Count assertions](https://mochajs.org/next/explainers/count-assertions)
+- [Spies](https://mochajs.org/explainers/spies)
+- [Third party reporters](https://mochajs.org/explainers/third-party-reporters)
+- [Third party UIs](https://mochajs.org/explainers/third-party-uis/)
+- [Tagging](https://mochajs.org/explainers/tagging)
+- [Find a specific global leak](https://mochajs.org/explainers/find-global-leaks)
+- [Count assertions](https://mochajs.org/explainers/count-assertions)
 
 ## Add-ons
 
-- [Related tools](https://mochajs.org/next/explainers/related-tools/)
+- [Related tools](https://mochajs.org/explainers/related-tools/)
