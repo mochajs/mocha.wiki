@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/stub-stdout/
+This page has moved to https://mochajs.org/explainers/stub-stdout/
