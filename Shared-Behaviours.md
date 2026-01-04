@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/shared-behaviours
+This page has moved to https://mochajs.org/explainers/shared-behaviours
