@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/tagging
+This page has moved to https://mochajs.org/explainers/tagging
