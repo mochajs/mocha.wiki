@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/spies/
+This page has moved to https://mochajs.org/explainers/spies/
