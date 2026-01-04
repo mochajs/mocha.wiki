@@ -1,1 +1,1 @@
-This page has moved to https://mochajs.org/next/explainers/global-variables/
+This page has moved to https://mochajs.org/explainers/global-variables/
